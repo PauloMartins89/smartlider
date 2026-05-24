@@ -27,14 +27,6 @@
       "expo-router",
       "expo-font",
       [
-        "expo-splash-screen",
-        {
-          "image": "./assets/splash-icon.png",
-          "resizeMode": "contain",
-          "backgroundColor": "#ffffff"
-        }
-      ],
-      [
         "expo-camera",
         {
           "cameraPermission": "Permite tirar fotos de apontamentos"
