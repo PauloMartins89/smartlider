@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "SmartL�der",
+    "slug": "smartlider",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "scheme": "smartlider",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "br.smartpro.smartlider"
+    },
+    "android": {
+      "package": "br.smartpro.smartlider",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Permite tirar fotos de apontamentos"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "owner": "paulo_martins",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "1f379ffd-098a-4c7c-aa93-b729ed5dfdda"
+      }
+    }
+  }
+}

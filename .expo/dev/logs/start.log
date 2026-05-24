@@ -1,0 +1,6 @@
+{"_e":"root:init","_t":1779580439176,"format":"v0-jsonl","version":"56.1.11"}
+{"_e":"env:mode","_t":1779580439178,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1779580439184,"mode":"development","files":["../..\\..\\.env"],"env":{"EXPO_PUBLIC_SUPABASE_ANON_KEY":"sb_publishable_oRxhlp63DarozDxE2ZDRZg_rDG_oPh_","EXPO_PUBLIC_SUPABASE_URL":"https://yfxkgwlxoszbapvgtpee.supabase.co"}}
+{"_e":"devserver:start","_t":1779580458177,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1779580458734,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1779580472972,"atlas":false,"workers":8,"host":"::","port":8083}

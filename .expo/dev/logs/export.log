@@ -1,0 +1,8 @@
+{"_e":"root:init","_t":1779580285164,"format":"v0-jsonl","version":"56.1.11"}
+{"_e":"env:mode","_t":1779580285387,"nodeEnv":"production","babelEnv":"production","mode":"production"}
+{"_e":"env:load","_t":1779580285391,"mode":"production","files":["../..\\..\\.env"],"env":{"EXPO_PUBLIC_SUPABASE_ANON_KEY":"sb_publishable_oRxhlp63DarozDxE2ZDRZg_rDG_oPh_","EXPO_PUBLIC_SUPABASE_URL":"https://yfxkgwlxoszbapvgtpee.supabase.co"}}
+{"_e":"devserver:start","_t":1779580285470,"mode":"production","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":true}
+{"_e":"metro:config","_t":1779580285874,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":true,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1779580286075,"atlas":false,"workers":8,"host":null,"port":null}
+{"_e":"metro:bundling:started","_t":1779580286904,"id":"1","platform":"android","environment":null,"entry":"..\\..\\node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:done","_t":1779580313917,"id":"1","total":1726,"ms":27013.6596}
